@@ -1,0 +1,2 @@
+# This .gitkeep file ensures the output directory is tracked by git
+# Output CSV files will be saved here but are ignored in .gitignore

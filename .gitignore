@@ -11,3 +11,8 @@ __pycache__/
 data/*.csv
 data/*.json
 !data/.gitkeep
+
+# Output
+output/*.csv
+output/*.json
+!output/.gitkeep
