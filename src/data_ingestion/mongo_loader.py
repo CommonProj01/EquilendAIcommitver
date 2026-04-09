@@ -130,7 +130,7 @@ class CreditScoringDataValidator:
             profile['numeric_stats'] = df[numeric_cols].describe().round(2).to_dict()
 
         # Categorical column statistics
-        categorical_cols = df.select_dtypes(include=['object', 'category']).columns
+        categorical_cols = df.select_dtypes(include=['str', 'object', 'category']).columns
         if len(categorical_cols) > 0:
             cat_stats = {}
             for col in categorical_cols:
